@@ -1,81 +1,209 @@
-# vikrantpatel24
+# Vikrant Patel
+
+**M.Sc. Energy and Process Engineering**  
+Technische Universität Berlin (TU Berlin), Germany
 
 ## About Me
 
-    Vikrant patel
-    M.Sc. Energy and Process Engineering 
-    Technische Universtät Berlin (TU Berlin)
+I am a Master's student in Energy and Process Engineering
+at TU Berlin with a particular interest in computational
+process engineering, numerical modelling, computational
+fluid dynamics (CFD), and sustainable energy systems.
 
-## Interests:
-    - Computational Fluid Dynamics (CFD)
-    - OpenFOAM
-    - Heat and Mass Transfer
-    - Chemical Reaction Engineering
-    - Thermodynamics
-    - Process Simulation
-    - Thermal Separation Technology
-    - Python(Numpy, Sciphy, Matplotlib)
-    - Matlab
-    - AspenPlus
+My work focuses on combining physics-based modelling,
+numerical simulation, and process engineering to analyse
+and optimise chemical reactors, industrial processes,
+and hydrogen-based energy technologies.
 
-### Projects
+## Research Interests
 
- ### 1. Hydrogen Power-to-X Reactor Digital Twin
-      Tools:
-      - Aspen Plus
-      - OpenFoam
-      - Python
+- Computational Fluid Dynamics (CFD)
+- Computational Process Engineering
+- Chemical Reaction Engineering
+- Reactive Flow and Multiphase Flow
+- Heat and Mass Transfer
+- Thermodynamics and Transport Phenomena
+- Numerical Modelling and Simulation
+- Hydrogen and Power-to-X Technologies
+- Process Optimisation and Digital Twins
 
-      Topics:
-      - Catalytic methanation reactor
-      - Reactive CFD, heat/mass transfer, kinetics
-      - CFD-assisted reactor design and optimization
-      - Digital twin / reduced-order modeling
+## Technical Skills
 
-      Status: Planned
+| Category | Tools and Methods |
+|---|---|
+| Programming | Python, MATLAB |
+| Scientific Computing | NumPy, SciPy, Pandas, Matplotlib |
+| CFD | OpenFOAM, ParaView |
+| Process Simulation | Aspen Plus, TESPy, EBSILON Professional |
+| Numerical Methods | FVM, ODEs, Numerical Integration |
+| Development Tools | Git, GitHub, VS Code, Jupyter |
 
-### 2. Dynamic-CSTR-Digital-Twin
-    Tools:
-    - Python
-    - Matlab
-    
-    Topics:
-    - Dynamic reactor modelling
-    - Process dynamic and control
-    - Mass Balances
-    - Energy Balances
-    - Parameter estimation, disturbances, controller performance
-    
-    status:Planned
+---
 
+## Research and Engineering Projects
 
-  ### 3. HeatExchanger-DigitalTwin
-      Tools:
-      - AspenPlus
-      - Matlab
-      - OpenFOAM
-    
-      Topics:
-      - Heat Transfer
-      - Dynamic Operation
-      - Model Validation
-    
-      Status: Planned
+### 1. Catalytic Fixed-Bed Reactor Digital Twin
 
-  ### 4 . Industrial CSTR Mixing CFD
-      Tools:
-      - OpenFOAM
-      - Python
+**Application:** CO2 Methanation / Power-to-Methane
 
-      Topics:
-      - Rushton Turbine vs. Pitched Blade Turbine
-      - MRF and Potentially sliding mesh
-      - velocity fields, mixing behavior, power consumption
-      - Mixing-performence comparison and optimization
-  
+**Status:** In Progress
 
+**Tools:** Python, OpenFOAM, Aspen Plus
 
+**Project Scope:**
 
-      
+- Packed-bed reactor hydrodynamics
+- Heterogeneous catalytic reaction kinetics
+- Coupled mass, momentum and energy balances
+- Isothermal and non-isothermal reactor modelling
+- Reactive CFD and porous-media modelling
+- Hotspot formation and thermal management
+- Experimental validation using published literature
+- Reactor design and operating-condition optimisation
 
-      
+**Repository:**
+[CO2 Methanation Reactor Digital Twin](https://github.com/vikrantpatel24/hydrogen-ptx-reactor-digital-twin)
+
+---
+
+### 2. Industrial CSTR Digital Twin
+
+**Application:** Continuous Stirred-Tank Reactors
+
+**Status:** Planned
+
+**Tools:** Python, MATLAB, OpenFOAM
+
+**Project Scope:**
+
+- Dynamic and non-isothermal reactor modelling
+- Coupled species and energy balances
+- Reactive CFD and species transport
+- Transient reactor behaviour
+- Process dynamics and control
+- Parameter estimation
+- Disturbance and stability analysis
+- Reactor performance optimisation
+
+---
+
+### 3. Industrial Power-to-Methanol Digital Twin
+
+**Application:** Renewable Methanol Production
+
+**Status:** Planned
+
+**Tools:** Python, Aspen Plus, OpenFOAM
+
+**Project Scope:**
+
+- Catalytic CO2 hydrogenation
+- Methanol synthesis reactor modelling
+- Reaction kinetics and chemical equilibrium
+- Multicomponent species transport
+- Heat and mass transfer
+- Process simulation and heat integration
+- Gas recycling and separation
+- Process efficiency and optimisation
+
+---
+
+### 4. SOEC Hydrogen Production Digital Twin
+
+**Application:** Solid Oxide Electrolysis Cells
+
+**Status:** Planned
+
+**Tools:** Python, MATLAB, OpenFOAM
+
+**Project Scope:**
+
+- High-temperature steam electrolysis
+- Electrochemical reaction modelling
+- Coupled heat and mass transport
+- Electrochemical and thermodynamic performance
+- Multiphysics numerical modelling
+- Temperature and current-density distributions
+- Hydrogen production efficiency
+- Operating-condition optimisation
+
+---
+
+## Additional Engineering Projects
+
+### Industrial Mixing CFD
+
+**Application:** Stirred-Tank Hydrodynamics
+
+**Tools:** OpenFOAM, Python, ParaView
+
+**Project Scope:**
+
+- Rushton Turbine vs. Pitched Blade Turbine
+- Multiple Reference Frame (MRF) modelling
+- Turbulent flow in stirred tanks
+- Velocity and pressure distributions
+- Flow circulation and mixing behaviour
+- Impeller power consumption
+- Mesh independence and numerical verification
+
+---
+
+### Heat Pump Modelling and Simulation
+
+**Tools:** TESPy, EBSILON Professional, Python
+
+**Project Scope:**
+
+- Thermodynamic modelling of a vapour-compression cycle
+- R600a refrigerant
+- Component-level mass and energy balances
+- Heat pump performance analysis
+- Coefficient of Performance (COP)
+- Cross-platform simulation comparison
+
+---
+
+## Research Methodology
+
+My computational projects follow a systematic
+engineering and research workflow:
+
+1. Literature review and problem definition
+2. Mathematical formulation of governing equations
+3. Numerical implementation
+4. Computational simulation
+5. Numerical verification
+6. Validation against experimental or reference data
+7. Sensitivity analysis and optimisation
+8. Reproducible scientific documentation
+
+---
+
+## Academic Background
+
+**Technische Universität Berlin**
+
+M.Sc. Energy and Process Engineering
+
+**Academic Focus:**
+
+- Computational Fluid Dynamics
+- Chemical Reaction Engineering
+- Advanced Thermodynamics
+- Process Modelling and Simulation
+- Thermal Process Engineering
+- Energy Engineering
+
+---
+
+## Contact
+
+**Vikrant Patel**
+
+Technische Universität Berlin, Germany
+
+Open to research collaborations, research internships,
+and Master's thesis opportunities in computational
+process engineering, CFD, reactor modelling,
+and sustainable energy technologies.
