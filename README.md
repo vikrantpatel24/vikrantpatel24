@@ -195,6 +195,9 @@ M.Sc. Energy and Process Engineering
 - Thermal Process Engineering
 - Energy Engineering
 
+ **Ruhr Universität Bochum**
+ B. Sc. Energy and Process engineering
+
 ---
 
 ## Contact
