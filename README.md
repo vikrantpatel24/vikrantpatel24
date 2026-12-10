@@ -42,7 +42,29 @@ and hydrogen-based energy technologies.
 
 ## Research and Engineering Projects
 
-### 1. Catalytic Fixed-Bed Reactor Digital Twin
+### 1. Industrial Mixing CFD
+
+**Application:** Industrial Stirred-Tank Hydrodynamics
+
+**Status:** Near Completion
+
+**Tools:** OpenFOAM, Python, ParaView
+
+**Project Scope:**
+
+- Rushton Turbine vs. Pitched Blade Turbine
+- Multiple Reference Frame (MRF) modelling
+- Turbulence modelling
+- Industrial stirred-tank hydrodynamics
+- Velocity and pressure distributions
+- Flow circulation and mixing behaviour
+- Impeller power consumption and power number
+- Mesh independence and numerical verification
+- Comparative impeller performance analysis
+
+---
+
+### 2. Catalytic Fixed-Bed Reactor Digital Twin
 
 **Application:** CO2 Methanation / Power-to-Methane
 
@@ -66,7 +88,7 @@ and hydrogen-based energy technologies.
 
 ---
 
-### 2. Industrial CSTR Digital Twin
+### 3. Industrial CSTR Digital Twin
 
 **Application:** Continuous Stirred-Tank Reactors
 
@@ -87,7 +109,7 @@ and hydrogen-based energy technologies.
 
 ---
 
-### 3. Industrial Power-to-Methanol Digital Twin
+### 4. Industrial Power-to-Methanol Digital Twin
 
 **Application:** Renewable Methanol Production
 
@@ -108,7 +130,7 @@ and hydrogen-based energy technologies.
 
 ---
 
-### 4. SOEC Hydrogen Production Digital Twin
+### 5. SOEC Hydrogen Production Digital Twin
 
 **Application:** Solid Oxide Electrolysis Cells
 
@@ -127,27 +149,7 @@ and hydrogen-based energy technologies.
 - Hydrogen production efficiency
 - Operating-condition optimisation
 
----
-
 ## Additional Engineering Projects
-
-### Industrial Mixing CFD
-
-**Application:** Stirred-Tank Hydrodynamics
-
-**Tools:** OpenFOAM, Python, ParaView
-
-**Project Scope:**
-
-- Rushton Turbine vs. Pitched Blade Turbine
-- Multiple Reference Frame (MRF) modelling
-- Turbulent flow in stirred tanks
-- Velocity and pressure distributions
-- Flow circulation and mixing behaviour
-- Impeller power consumption
-- Mesh independence and numerical verification
-
----
 
 ### Heat Pump Modelling and Simulation
 
