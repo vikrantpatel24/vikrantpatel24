@@ -20,32 +20,34 @@
 
 ### Projects
 
-### 1. Dynamic-CSTR-Digital-Twin
+ ### 1. Hydrogen Power-to-X Reactor Digital Twin
+      Tools:
+      - Aspen Plus
+      - OpenFoam
+      - Python
+
+      Topics:
+      - Catalytic methanation reactor
+      - Reactive CFD, heat/mass transfer, kinetics
+      - CFD-assisted reactor design and optimization
+      - Digital twin / reduced-order modeling
+
+      Status: Planned
+
+### 2. Dynamic-CSTR-Digital-Twin
     Tools:
     - Python
     - Matlab
     
     Topics:
-    - Dynamic Simulation
+    - Dynamic reactor modelling
+    - Process dynamic and control
     - Mass Balances
     - Energy Balances
-    - PID Control
+    - Parameter estimation, disturbances, controller performance
     
     status:Planned
 
-### 2. Energy System CFD and DigitalTwin
-    Tools:
-    - OpenFOAM
-    - Python
-    - Optional Aspen Plus
-    
-    Topics:
-    - Industrial Cooling
-    - Thermal Energy Storage
-    - Hydrogen/Process Cooling
-    - Decarbonization
-    
-    Status: Planned
 
   ### 3. HeatExchanger-DigitalTwin
       Tools:
@@ -60,18 +62,19 @@
     
       Status: Planned
 
-  ### 4. Carbon Capture
+  ### 4 . Industrial CSTR Mixing CFD
       Tools:
-      - Aspen Plus
-      - OpenFoam
+      - OpenFOAM
       - Python
 
       Topics:
-      - Carbon Capture
-      - Mass Transfer
-      - Multiscale Modelling
+      - Rushton Turbine vs. Pitched Blade Turbine
+      - MRF and Potentially sliding mesh
+      - velocity fields, mixing behavior, power consumption
+      - Mixing-performence comparison and optimization
+  
 
-      Status: Planned
+
 
       
 
